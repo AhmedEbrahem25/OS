@@ -1,0 +1,4 @@
+file1 and file2 explain the Linker how to  work after the compiler the fiels and create object fiels make the aggregation
+must compile 2 files in the same line ex/ gcc file1.c file2.c -o program
+				doesn't work linker if used it this way gcc file.c 
+									gcc file2.c
